@@ -2,7 +2,7 @@
 
 A maize leaf screening and agricultural advisory prototype for smallholder farmers in South Africa.
 
-**Team:** Next Gen-ML — Armstrong Makome and Precious  
+**Team:** Next Gen-ML - Armstrong Makome and Precious  Leutle
 **Institution:** University of Mpumalanga, Pretoria Cohort  
 **Project:** AI Research Foundations Capstone, 2026
 

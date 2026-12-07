@@ -55,7 +55,7 @@ The custom splitter aims for approximately 70% training, 15% validation and 15% 
 
 The available source descriptions do not establish coverage of South African maize varieties, local disease patterns, early symptoms, mixed conditions or common field-photography conditions. Independent local images will be needed to assess that gap.
 
-No personal farmer information or precise farm locations are included in this package. Newly collected photos will need appropriate permission, and personal identifiers should be kept out of public filenames and manifests.
+No personal farmer information or precise farm locations are included in this repository. Newly collected photos will need appropriate permission, and personal identifiers should be kept out of public filenames and manifests.
 
 In demo mode, photos stay in the browser. A real check requires consent before a resized JPEG is sent to a configured prediction service. The supplied API processes image bytes in memory without saving them. Hosting and logging settings will need a separate review before field deployment.
 

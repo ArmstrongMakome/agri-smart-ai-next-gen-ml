@@ -60,7 +60,7 @@ After training, the evaluation record should include `metrics.json`, `test_predi
 
 The app provides general follow-up information and encourages extension assessment when symptoms are unclear, persistent or spreading. Symptom descriptions link to University of Minnesota Extension. Their applicability needs review by South African agricultural experts before field use.
 
-Demo photos stay in the browser. Real uploads require consent and are processed in memory by the supplied API. Saved summaries contain text rather than photos or location. The feedback function downloads a report; a team-reviewed reporting channel still needs to be established.
+Demo photos stay in the browser. Real uploads require consent and are processed in memory by the API. Saved summaries contain text rather than photos or location. The feedback function downloads a report; a team-reviewed reporting channel still needs to be established.
 
 The next model review should follow dataset curation and the first held-out evaluation. Local field testing, accessibility checks and adviser review are needed before a farmer pilot.
 

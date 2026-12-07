@@ -1,12 +1,21 @@
-# Demonstration notes
+# Using the prototype
 
-The demonstration follows a farmer from a leaf photograph to useful follow-up information. Allow about three minutes.
+## Explore a sample
 
-1. Introduce the project: preliminary maize leaf screening for smallholder farmers in South Africa. Explain that this version runs in demo mode while the disease model is being prepared.
-2. Choose **Common rust**, then **Explore this sample**. Show the example result, follow-up steps and extension resource. The illustration selects a fixed result; it is not being classified by AI.
-3. Select **Save summary**, open **Saved checks** and reopen the notes. Explain that the summary contains text without a photo or location.
-4. Return to **Check a leaf** and try the uncertain example. Show that the app requests more information rather than returning a disease label.
-5. Upload a clear maize leaf photo and choose **Check photo readiness**. The current app checks basic image properties; a trained model is needed for classification.
-6. Close with the remaining work: resolve the dataset gaps, train and evaluate MobileNetV2, then review the guidance and usability with local advisers and farmers.
+Under **Explore a sample leaf**, choose a condition and select **Explore this sample**. The result page shows general follow-up steps and an extension resource. Samples use fixed example results and remain labelled as demonstrations.
 
-If a trained model is connected later, demonstrate the upload-consent step and identify the model version used for the result.
+Choose **Save summary** to keep the text on this device, then open **Saved checks** to revisit it. The summary does not store the photo or location. **Download notes** saves a text copy.
+
+## Add a photo
+
+Use **Choose a photo**, drag a supported image into the upload area, or use **Take a photo** on a device that supports it. Confirm that the image shows a maize leaf.
+
+Without a connected model, **Check photo readiness** checks basic image properties. It does not classify the leaf. Once trained weights are connected, the app requests consent before sending the photo to the prediction service.
+
+## Try an uncertain result
+
+Select **Try an uncertain result** below the sample leaves. This example shows the follow-up guidance used when the system cannot separate the supported conditions reliably. It returns no disease label.
+
+## Connect a trained model
+
+Open **The project → Developer setup** and enter the prediction service address. See the [implementation notes](IMPLEMENTATION.md) for the model files and API setup.

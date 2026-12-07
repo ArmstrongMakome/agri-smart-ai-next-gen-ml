@@ -17,7 +17,7 @@ The tests use synthetic colour images and a fixed test runtime. They verify soft
 
 ## Manual check
 
-The prototype was run locally on Windows and its interface was shown in a screenshot. A complete browser-flow test and checks on target phones have not been completed.
+The prototype was run locally on Windows. Complete browser-flow testing and checks on target phones are still pending.
 
 ## Remaining validation
 

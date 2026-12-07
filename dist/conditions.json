@@ -1,0 +1,42 @@
+{
+  "healthy": {
+    "name": "Healthy-looking leaf",
+    "short": "Healthy",
+    "tone": "green",
+    "tag": "Keep monitoring",
+    "summary": "No obvious signs of the three supported diseases in this example. A healthy-looking leaf does not rule out other crop problems.",
+    "symptoms": "A mostly even green surface, without the rust pustules or dead patches illustrated in this guide.",
+    "steps": ["Keep checking several plants across your field, including the lower leaves.", "Take another photo if new spots, discolouration or wilting appear.", "Ask an extension officer about symptoms that persist, even if a leaf looks healthy here."],
+    "source": null
+  },
+  "common_rust": {
+    "name": "Common rust",
+    "short": "Common rust",
+    "tone": "rust",
+    "tag": "Ask an adviser",
+    "summary": "Rust-like spots can be consistent with common rust. Similar-looking diseases exist, so confirmation matters.",
+    "symptoms": "Small, raised, rusty-brown pustules may occur on both sides of the leaf.",
+    "steps": ["Photograph both sides of the affected leaf in clear, natural light.", "Check nearby plants and note how widely the symptoms occur.", "Show the photos to an agricultural extension officer before choosing any treatment."],
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn"
+  },
+  "northern_leaf_blight": {
+    "name": "Northern leaf blight",
+    "short": "Leaf blight",
+    "tone": "gold",
+    "tag": "Ask an adviser",
+    "summary": "Long dead patches can be consistent with northern leaf blight. A photo alone cannot confirm the cause.",
+    "symptoms": "Long, canoe-shaped patches that turn tan; symptoms may start on lower leaves.",
+    "steps": ["Take a close-up of the patches and a second photo showing the whole plant.", "Look at the lower and upper leaves on several plants and record changes.", "Arrange an extension assessment, especially if symptoms are spreading quickly."],
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight"
+  },
+  "grey_leaf_spot": {
+    "name": "Grey leaf spot",
+    "short": "Grey leaf spot",
+    "tone": "slate",
+    "tag": "Ask an adviser",
+    "summary": "Rectangular dead patches can be consistent with grey leaf spot. Other leaf problems may look similar.",
+    "symptoms": "Grey to brown rectangular patches, often with straight edges along the leaf veins.",
+    "steps": ["Photograph the affected area clearly so that the leaf veins are visible.", "Check several plants and note whether patches are becoming more widespread.", "Ask an extension officer to confirm the problem and discuss locally appropriate management."],
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn"
+  }
+}

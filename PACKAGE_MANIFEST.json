@@ -1,0 +1,192 @@
+{
+  "project": "Agri-Smart AI",
+  "team": "Next Gen-ML",
+  "prepared_at": "2026-12-07T05:28:51.083570+00:00",
+  "revision": "Documentation edit",
+  "implementation_stage": "prototype_without_trained_disease_weights",
+  "trained_model_included": false,
+  "disease_metrics_measured": false,
+  "public_repository_created": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 135,
+      "sha256": "b827d56996c76de39488718a338d6da7510b08855aa542a7028f95a678b50b5a"
+    },
+    {
+      "path": "DATA_CARD.md",
+      "bytes": 5729,
+      "sha256": "975f6ba8d8add25c16f7769e6ea7d1777467317939509fd6d5e27b23415e5ebb"
+    },
+    {
+      "path": "MODEL_CARD.md",
+      "bytes": 5583,
+      "sha256": "e7caef573a237f2680520ab3b8f041ea70a95de46c38f78c527913c151dff547"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4132,
+      "sha256": "bdc28eada5f7f032b98e68a606f79bd257b947990b3f35dde65ca4de21bda920"
+    },
+    {
+      "path": "SUBMISSION_GUIDE.md",
+      "bytes": 1692,
+      "sha256": "30037ce7f3e9a7689f4a20c00dde1a26952d4dae8d3cea8675771e1a6580d708"
+    },
+    {
+      "path": "backend/__init__.py",
+      "bytes": 40,
+      "sha256": "5ededfe0f9358aedab091e74deaf18cc877c0718cca4da7a84f38f0d2d0c3f96"
+    },
+    {
+      "path": "backend/app.py",
+      "bytes": 4085,
+      "sha256": "4dd92ed757e7556a2b38d3219eb6a0b08ff5fe044ca65258e53ff2c4c81d36aa"
+    },
+    {
+      "path": "backend/domain.py",
+      "bytes": 3450,
+      "sha256": "bb543735faf322434185b1b8b4a7e56448c871d2506c46bd3d1e2393eeb45262"
+    },
+    {
+      "path": "backend/model.py",
+      "bytes": 1790,
+      "sha256": "1c57383c10c525dd749f77cb18cb354d2fa4ea0aca76afd19b0755a8249a28c3"
+    },
+    {
+      "path": "dist/app.js",
+      "bytes": 22095,
+      "sha256": "6238dd6e627121630062298e977adcebf9fba9766c8e0f75f3545db6e7a788ef"
+    },
+    {
+      "path": "dist/assets/common_rust.svg",
+      "bytes": 11198,
+      "sha256": "7d7c22f5be5029491542081703c6a4623d7f1c3189502de698b65faccb806e33"
+    },
+    {
+      "path": "dist/assets/grey_leaf_spot.svg",
+      "bytes": 2302,
+      "sha256": "199bb48a04d05ec51e19b9f3059f1bc686faa70dee844ef3e935d5a852728f66"
+    },
+    {
+      "path": "dist/assets/healthy.svg",
+      "bytes": 1712,
+      "sha256": "968b7bfe83989c5b85b8a26a40b3da5c9e950fb01170462338a8fafcc6a35795"
+    },
+    {
+      "path": "dist/assets/maize.svg",
+      "bytes": 1959,
+      "sha256": "84688e3e090eaca4a03898028507f28c33a25ebed13508a1b409900ccb0d895b"
+    },
+    {
+      "path": "dist/assets/mark.svg",
+      "bytes": 401,
+      "sha256": "1cba275af0d214a99f6ae2fc102ffca6a138db03116795b72a3c4da6e97b3cef"
+    },
+    {
+      "path": "dist/assets/northern_leaf_blight.svg",
+      "bytes": 2054,
+      "sha256": "f15119ca1258b28275ad41d1cc77e8f84299e40a3d02d109d875c11176f0a174"
+    },
+    {
+      "path": "dist/conditions.json",
+      "bytes": 2789,
+      "sha256": "eea26ca3ec2a846e24a4ee87b9386b2e1c4ed4e35ad4d1917aa20489ec44db02"
+    },
+    {
+      "path": "dist/core.mjs",
+      "bytes": 2864,
+      "sha256": "19808bc0d3d23eab76682732e7362aaaef6c60a4f8aefc4233a02b6d705d611e"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 13000,
+      "sha256": "f2491cf3d7868d4ec3902278d810d709fcb6777ba7ecdc421bae980248b1a173"
+    },
+    {
+      "path": "dist/styles.css",
+      "bytes": 24129,
+      "sha256": "887f91d59ca6ebe076344b8dc66d061be48b739bf515e1a8b79edb7d225c615a"
+    },
+    {
+      "path": "docs/ACCEPTANCE.md",
+      "bytes": 1612,
+      "sha256": "c0c568c29255d671968dcaea49d22e2997af4010bf384a386aebbfcfeafd263b"
+    },
+    {
+      "path": "docs/DEMO.md",
+      "bytes": 1268,
+      "sha256": "8ab2385bf44f5c2769d7c6cc78120fb0f80a9557408615660a68bf372b9b073c"
+    },
+    {
+      "path": "docs/IMPLEMENTATION.md",
+      "bytes": 5775,
+      "sha256": "0b3e1ce94fa2b18183e70bcdbf4e0edcb891f678b30e8620dec0e8808c3df020"
+    },
+    {
+      "path": "docs/MODEL_CARD.md",
+      "bytes": 228,
+      "sha256": "ae1a4300f3213e01613541706b21ab0a77d011916715544097ebb08102c2867a"
+    },
+    {
+      "path": "ml/__init__.py",
+      "bytes": 69,
+      "sha256": "78950cfc90b9a62f7cf1f3768d2ac976ce198a92fdc4b0b6e7971669d25d2686"
+    },
+    {
+      "path": "ml/draw_samples.py",
+      "bytes": 2479,
+      "sha256": "a95eba57c9a31c797821a5fd8bcd85b929135192f6cc536359fb4adda0084cd9"
+    },
+    {
+      "path": "ml/evaluate.py",
+      "bytes": 1866,
+      "sha256": "87153670a9a2f5c0cb067581d8395683321364dc97d9dde38a6581efd4c5cb87"
+    },
+    {
+      "path": "ml/prepare_data.py",
+      "bytes": 6563,
+      "sha256": "3ff69a917060baf5a03a1a0eb532a26fe490b507614332e7f503d3a108efc2a1"
+    },
+    {
+      "path": "ml/train.py",
+      "bytes": 7470,
+      "sha256": "72c3223afc158576fb9acb581bf9d7ce97bb263dcc313348e4972b0aa7a37774"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 56,
+      "sha256": "7e0f5dd7be8945d15313255b405335a4773290d2eb8d18f08fe9fbec4ed917fd"
+    },
+    {
+      "path": "requirements-ml.txt",
+      "bytes": 61,
+      "sha256": "bf55d34f9a88bb2fd65e44ae32754f7d6c3cac5bd9bd13d4231d99eed1fe4a2c"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 130,
+      "sha256": "87278a2528fe9f95a425a943a16ced3b36e09fda103008ae10d3dd4583dde1bc"
+    },
+    {
+      "path": "scripts/package_source.py",
+      "bytes": 952,
+      "sha256": "5d631cc1c772b5424f2b9fd4dd40d44e436870b09b036d1b018204f7a4b50982"
+    },
+    {
+      "path": "tests/frontend.test.mjs",
+      "bytes": 2158,
+      "sha256": "a7ee83db6b7d2186a59a8fcd8850d8b0b394408d553790877f95420bed0a99ca"
+    },
+    {
+      "path": "tests/test_backend.py",
+      "bytes": 5384,
+      "sha256": "219f223c92be317758c1eb1bf22e56baa827a1a650599eb1144f99fec5f710fc"
+    },
+    {
+      "path": "tests/test_data.py",
+      "bytes": 2936,
+      "sha256": "f2022cfef694ebf7eda78948da0e6bc4580c977c82083c70e738e9a678d44926"
+    }
+  ]
+}

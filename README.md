@@ -57,4 +57,4 @@ After resolving them, the next steps are to train MobileNetV2, report held-out r
 
 The tool provides preliminary information. It does not confirm a diagnosis, prescribe pesticides or make treatment decisions for a farmer. English is implemented; local-language support remains future work.
 
-The package contains Python scripts, documentation and educational illustrations. Training images, trained weights and the Python environment are not included. See [SUBMISSION_GUIDE.md](SUBMISSION_GUIDE.md) for publishing the repository.
+The package contains Python scripts, documentation and educational illustrations. Training images, trained weights and the Python environment are not included.
